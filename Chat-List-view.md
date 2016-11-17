@@ -1,1 +1,1 @@
-![](http://i.imgur.com/ZdxaDcY.jpg)Chat list view
+![](http://i.imgur.com/cfH9Hj6.jpg)
